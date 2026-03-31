@@ -1,0 +1,15 @@
+{
+  "name": "dir-size",
+  "version": "1.0.0",
+  "description": "Directory size analyzer with tree view",
+  "main": "src/cli.js",
+  "bin": { "dirsize": "./src/cli.js" },
+  "scripts": { "start": "node src/cli.js" },
+  "keywords": ["directory", "size", "analyzer", "tree", "disk", "cli"],
+  "author": "bossmanfm",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0"
+  }
+}
